@@ -1,5 +1,9 @@
 # Gốm Ơi — Website Gốm Thủ Công
 
+Website Gốm Ơi – Nơi cảm xúc hóa hình. Khám phá gốm thủ công Việt, mua sắm sản phẩm và đặt lịch workshop làm gốm.
+
+Website: [gom-oi-pottery.vercel.app](https://gom-oi-pottery.vercel.app)
+
 ## Cấu trúc thư mục chuẩn
 
 ```text
@@ -23,3 +27,9 @@ gom-thu-cong-web/
 python -m http.server 8080 -d frontend
 ```
 Mở trình duyệt tại `http://localhost:8080`.
+
+## Deploy
+
+Vercel project: `gom-oi-pottery`.
+
+Push lên nhánh `main` để Vercel tự động deploy bản production.
