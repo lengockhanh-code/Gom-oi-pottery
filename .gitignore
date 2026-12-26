@@ -1,0 +1,10 @@
+.vercel
+.env*
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+.freebuff/
+tmp/
+frontend/public/assets/images/originals/
+frontend/public/assets/images/*.md

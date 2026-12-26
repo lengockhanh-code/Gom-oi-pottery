@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Workshop Làm Gốm Thủ Công — Gốm Ơi</title>
+  <meta name="description" content="Trải nghiệm làm gốm thủ công tại Gốm Ơi Workshop: chuốt bàn xoay, tạo hình đất sét, vẽ men khoáng tự nhiên và nhận thành phẩm sau nung.">
+  <link rel="icon" type="image/png" href="public/assets/logo-gom-oi-brush-transparent-v6.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/styles/tokens.css">
+  <link rel="stylesheet" href="src/styles/base.css?v=3">
+  <link rel="stylesheet" href="src/styles/components.css?v=13">
+  <link rel="stylesheet" href="src/styles/workshop.css?v=16">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main id="main-content" class="workshop-page">
+    <!-- 1. Workshop Hero -->
+    <section class="workshop-hero">
+      <div class="workshop-hero-bg" aria-hidden="true"></div>
+      <div class="workshop-hero-overlay" aria-hidden="true"></div>
+      <div class="container workshop-hero-grid">
+        <div class="workshop-hero-content reveal">
+
+          <h1 class="workshop-hero-title">Trải Nghiệm Làm Gốm Thủ Công — <em>Gốm Ơi Workshop</em></h1>
+          <p class="workshop-hero-subtitle">Tạm gác lại nhịp sống vội vã, tự tay chạm vào đất sét mát lành, điều khiển bàn xoay và tạo nên món đồ gốm mang dấu ấn riêng của bạn dưới sự hướng dẫn tận tình từ nghệ nhân.</p>
+          <div class="workshop-hero-actions">
+            <a href="#booking-form" class="btn btn-primary btn-lg">Đặt lịch ngay</a>
+            <a href="#packages" class="btn btn-outline btn-lg">Khám phá các gói</a>
+          </div>
+          <div class="workshop-hero-metrics" aria-label="Thông tin nổi bật">
+            <div class="hero-metric">
+              <strong>2 – 3 giờ</strong>
+              <span>Thời lượng thư giãn</span>
+            </div>
+            <div class="hero-metric">
+              <strong>100%</strong>
+              <span>Hướng dẫn tận tay</span>
+            </div>
+            <div class="hero-metric">
+              <strong>7 – 10 ngày</strong>
+              <span>Nhận gốm sau nung</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="workshop-hero-card reveal">
+          <div class="workshop-hero-badge">Xưởng Gốm Ơi · Hưng Yên</div>
+          <h2 class="workshop-hero-card-title">Chạm Đất, Vẽ Men, Gói Trọn Bình Yên</h2>
+          <p class="workshop-hero-card-desc">Phù hợp cho người mới bắt đầu, các buổi hẹn hò cuối tuần, gia đình có trẻ nhỏ hoặc hoạt động gắn kết đội nhóm.</p>
+          <ul class="workshop-hero-checklist">
+            <li>Bao gồm toàn bộ đất sét, dụng cụ &amp; màu men</li>
+            <li>Sản phẩm được nung lò 1.250°C an toàn thực phẩm</li>
+            <li>Miễn phí trà thảo mộc trong suốt buổi trải nghiệm</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Workshop Packages -->
+    <section id="packages" class="section workshop-packages-section">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow">Lựa chọn trải nghiệm</span>
+          <h2 class="section-title">Các Gói Workshop Tại Gốm Ơi</h2>
+          <p class="section-subtitle">Chọn gói trải nghiệm phù hợp với nhu cầu của bạn. Mức giá dưới đây là giá dự kiến tham khảo, đã bao gồm nguyên liệu và chi phí nung hoàn thiện.</p>
+        </div>
+
+        <div class="package-groups">
+          <section class="package-group" aria-labelledby="painting-packages-title">
+            <div class="package-group-heading">
+              <h3 id="painting-packages-title"><svg class="package-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6 4 4M6 14l8-8 4 4-8 8H6z"/><path d="M6 14c-4 0-1 6-5 7 5 1 9-1 9-4"/></svg>01. Workshop Vẽ</h3>
+            </div>
+            <div class="package-group-grid">
+              <article class="package-card reveal" data-package="ve-voi">
+                <div class="package-head">
+                  <img class="package-photo" src="public/assets/images/workshop-painted-cup.png" alt="Cốc gốm trang trí" width="128" height="128" loading="lazy">
+                  <span class="package-tag">Workshop Vẽ</span>
+                  <h4 class="package-title">Vẽ vời</h4>
+                  <div class="package-price">159.000đ <span>/ khách</span></div>
+                </div>
+                <ul class="package-features">
+                  <li><svg class="package-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18h2a2 2 0 0 0 1-4 2 2 0 0 1 1-4h2c5 0 2-10-6-10Z"/><circle cx="7" cy="10" r=".7"/><circle cx="11" cy="7" r=".7"/><circle cx="16" cy="8" r=".7"/></svg><span>01 phôi gốm có sẵn + 0,1 kg đất sét</span></li>
+                  <li><svg class="package-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6 4 4M6 14l8-8 4 4-8 8H6z"/><path d="M6 14c-4 0-1 6-5 7 5 1 9-1 9-4"/></svg><span>Tự do tô màu và trang trí trên 01 phôi gốm có sẵn (kèm 0,1 kg đất sét để nặn thêm chi tiết nổi trang trí).</span></li>
+                  <li><svg class="package-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5v9l-9 5-9-5V8zM3 8l9 5 9-5M12 13v9"/></svg><span>Đã bao gồm màu vẽ, dụng cụ, tráng men và nung hoàn thiện.</span></li>
+                </ul>
+                <button type="button" class="btn btn-primary btn-block js-select-package" data-package="ve-voi"><svg class="package-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 2v6M17 2v6M3 11h18M7 15h1M12 15h1M17 15h1M7 18h1M12 18h1"/></svg><span>Đặt lịch ngay</span><svg class="package-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+              </article>
+            </div>
+          </section>
+          <section class="package-group package-group-modeling" aria-labelledby="modeling-packages-title">
+            <div class="package-group-heading">
+              <h3 id="modeling-packages-title"><svg class="package-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6l-1 5c0 2 5 3 5 8s-14 5-14 0 5-6 5-8z"/><path d="M9 6h6M6 17h12"/></svg>02. Workshop Nặn</h3>
+            </div>
+            <div class="package-group-grid">
+              <article class="package-card reveal" data-package="xiu-xiu">
+                <div class="package-head">
+                  <span class="package-photo-frame"><img class="package-photo" src="public/assets/images/workshop-clay-mug.png" alt="Cốc gốm thủ công" width="128" height="128" loading="lazy"></span>
+                  <span class="package-tag">Nhỏ · 0,4 kg</span>
+                  <h4 class="package-title">Xíu xiu</h4>
+                  <div class="package-price">149.000đ <span>/ khách</span></div>
+                </div>
+                <ul class="package-features">
+                  <li><svg class="package-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v17M6 21h12M4 6h16M5 6 2 15h6zm14 0-3 9h6z"/></svg><span>Định lượng: 0,4 kg đất sét</span></li>
+                  <li><svg class="package-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 13V5a1.5 1.5 0 0 1 3 0v7-9a1.5 1.5 0 0 1 3 0v9-7a1.5 1.5 0 0 1 3 0v8-5a1.5 1.5 0 0 1 3 0v7c0 4-3 7-7 7-3 0-4-2-6-4l-4-5c-1-2 1-3 2-2l3 3"/></svg><span>Nặn tay hoặc xoay bàn xoay tạo hình sản phẩm nhỏ (khay trang sức, đế lót ly, chén trà, gạt tàn, tượng mini...).</span></li>
+                  <li><svg class="package-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="14" cy="5" rx="7" ry="3"/><path d="M7 5v4c0 4 14 4 14 0V5M7 9v4c0 4 14 4 14 0V9M7 11c-7 0-7 6 0 6 3 0 5-1 5-3M2 14v5c0 4 12 4 12 0v-3"/></svg><span>Đã bao gồm hướng dẫn, màu vẽ và chi phí nung.</span></li>
+                </ul>
+                <button type="button" class="btn btn-primary btn-block js-select-package" data-package="xiu-xiu"><svg class="package-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 2v6M17 2v6M3 11h18M7 15h1M12 15h1M17 15h1M7 18h1M12 18h1"/></svg><span>Đặt lịch ngay</span><svg class="package-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+              </article>
+
+              <article class="package-card package-card-featured reveal" data-package="vua-van">
+                <div class="package-head">
+                  <span class="package-photo-frame"><img class="package-photo" src="public/assets/images/workshop-scalloped-bowl.png" alt="Bát gốm thủ công" width="128" height="128" loading="lazy"></span>
+                  <span class="package-tag accent">Phổ biến · 0,9 kg</span>
+                  <h4 class="package-title">Vừa vặn</h4>
+                  <div class="package-price">199.000đ <span>/ khách</span></div>
+                </div>
+                <ul class="package-features">
+                  <li><svg class="package-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v17M6 21h12M4 6h16M5 6 2 15h6zm14 0-3 9h6z"/></svg><span>Định lượng: 0,9 kg đất sét</span></li>
+                  <li><svg class="package-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c0 6-3 9-9 9 6 0 9 3 9 9 0-6 3-9 9-9-6 0-9-3-9-9Z"/></svg><span>Tạo hình sản phẩm trung bình dùng hàng ngày (cốc uống nước, bát ăn, đĩa nhỏ, lọ hoa mini...).</span></li>
+                  <li><svg class="package-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="14" cy="5" rx="7" ry="3"/><path d="M7 5v4c0 4 14 4 14 0V5M7 9v4c0 4 14 4 14 0V9M7 11c-7 0-7 6 0 6 3 0 5-1 5-3M2 14v5c0 4 12 4 12 0v-3"/></svg><span>Đã bao gồm hướng dẫn, màu vẽ và chi phí nung.</span></li>
+                </ul>
+                <button type="button" class="btn btn-primary btn-block js-select-package" data-package="vua-van"><svg class="package-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 2v6M17 2v6M3 11h18M7 15h1M12 15h1M17 15h1M7 18h1M12 18h1"/></svg><span>Đặt lịch ngay</span><svg class="package-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+              </article>
+
+              <article class="package-card reveal" data-package="bu-bam">
+                <div class="package-head">
+                  <span class="package-photo-frame"><img class="package-photo" src="public/assets/images/workshop-flower-vase.png" alt="Bình gốm trang trí" width="128" height="128" loading="lazy"></span>
+                  <span class="package-tag">Lớn / Đôi · 1,6 kg</span>
+                  <h4 class="package-title">Bụ bẫm</h4>
+                  <div class="package-price">269.000đ <span>/ khách</span></div>
+                </div>
+                <ul class="package-features">
+                  <li><svg class="package-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v17M6 21h12M4 6h16M5 6 2 15h6zm14 0-3 9h6z"/></svg><span>Định lượng: 1,6 kg đất sét</span></li>
+                  <li><svg class="package-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5v9l-9 5-9-5V8zM3 8l9 5 9-5M12 13v9"/></svg><span>Tạo hình sản phẩm lớn hoặc làm theo bộ đôi (bình hoa lớn, tô lớn, bộ cốc đĩa...).</span></li>
+                  <li><svg class="package-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L21 5"/></svg><span>Đã bao gồm hướng dẫn chi tiết, màu vẽ và chi phí nung.</span></li>
+                </ul>
+                <button type="button" class="btn btn-primary btn-block js-select-package" data-package="bu-bam"><svg class="package-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 2v6M17 2v6M3 11h18M7 15h1M12 15h1M17 15h1M7 18h1M12 18h1"/></svg><span>Đặt lịch ngay</span><svg class="package-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+              </article>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="workshop-help-section" aria-labelledby="workshop-help-title">
+      <div class="container">
+        <div class="workshop-help">
+          <span class="workshop-help-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H4l-1 1v-8.5A8.5 8.5 0 0 1 11.5 4h1a8.5 8.5 0 0 1 8.5 7.5Z"/><path d="M8 10h8M8 14h5"/></svg></span>
+          <div class="workshop-help-copy">
+            <h2 id="workshop-help-title">Cần tư vấn hoặc đi cùng nhóm?</h2>
+            <p>Nhắn Gốm Ơi để được gợi ý gói trải nghiệm, chọn lịch và sắp xếp chỗ cho cả nhóm.</p>
+          </div>
+          <a class="btn btn-primary workshop-help-link" href="https://m.me/61574375342633" target="_blank" rel="noopener noreferrer" aria-label="Nhắn Messenger cho Gốm Ơi để tư vấn workshop và lịch nhóm">Nhắn xưởng <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Process / What You'll Do -->
+    <section id="process" class="section workshop-process-section">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow">Hành trình sáng tạo</span>
+          <h2 class="section-title">Bạn Sẽ Làm Gì Tại Workshop?</h2>
+          <p class="section-subtitle">Bốn bước nhẹ nhàng để biến khối đất sét mộc mạc thành tác phẩm gốm mang dấu ấn cá nhân.</p>
+        </div>
+
+        <div class="process-timelines">
+          <div class="timeline-block reveal">
+            <h3 class="timeline-group-title">1. Quy trình Workshop Vẽ (Vẽ vời)</h3>
+            <div class="workshop-timeline">
+              <div class="timeline-item">
+                <div class="timeline-node">01</div>
+                <div class="timeline-card">
+                  <img src="public/assets/images/ws-blanks.jpg" alt="Chọn phôi gốm có sẵn" class="timeline-img" loading="lazy">
+                  <div class="timeline-content">
+                    <h4>Chọn 01 phôi gốm có sẵn</h4>
+                    <p>Tự chọn phôi gốm yêu thích (cốc, bát, đĩa, lọ hoa...) đã được xưởng tạo hình sẵn.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-node">02</div>
+                <div class="timeline-card">
+                  <img src="public/assets/images/ws-detail.jpg" alt="Nặn thêm chi tiết nổi" class="timeline-img" loading="lazy">
+                  <div class="timeline-content">
+                    <h4>Nặn thêm chi tiết nổi</h4>
+                    <p>Sử dụng 0,1 kg đất sét kèm theo để nặn tai, nơ, họa tiết 3D gắn lên phôi gốm.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-node">03</div>
+                <div class="timeline-card">
+                  <img src="public/assets/images/ws-painting.jpg" alt="Tự do tô màu và trang trí" class="timeline-img" loading="lazy">
+                  <div class="timeline-content">
+                    <h4>Tự do tô màu &amp; trang trí</h4>
+                    <p>Phối màu men gốm, vẽ họa tiết và viết chữ kỷ niệm với đầy đủ cọ và dụng cụ.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-node">04</div>
+                <div class="timeline-card">
+                  <img src="public/assets/images/ws-kiln.jpg" alt="Tráng men và nung hoàn thiện" class="timeline-img" loading="lazy">
+                  <div class="timeline-content">
+                    <h4>Tráng men &amp; nung hoàn thiện</h4>
+                    <p>Xưởng tráng men bóng an toàn thực phẩm và nung lò 1.250°C trước khi trao tay bạn.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-block reveal">
+            <h3 class="timeline-group-title">2. Quy trình Workshop Nặn (Nặn nặn)</h3>
+            <div class="workshop-timeline">
+              <div class="timeline-item">
+                <div class="timeline-node">01</div>
+                <div class="timeline-card">
+                  <img src="public/assets/images/ws-clay.jpg" alt="Chọn hạng mức đất sét" class="timeline-img" loading="lazy">
+                  <div class="timeline-content">
+                    <h4>Chọn hạng mức đất sét</h4>
+                    <p>Chọn định lượng phù hợp: Xíu xiu (0,4 kg), Vừa vặn (0,9 kg) hoặc Bụ bẫm (1,6 kg).</p>
+                  </div>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-node">02</div>
+                <div class="timeline-card">
+                  <img src="public/assets/images/ws-wheel.jpg" alt="Nặn tay hoặc xoay bàn xoay" class="timeline-img" loading="lazy">
+                  <div class="timeline-content">
+                    <h4>Nặn tay hoặc xoay bàn xoay</h4>
+                    <p>Tự tay tạo hình sản phẩm dưới sự hướng dẫn chi tiết của nghệ nhân tại xưởng.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-node">03</div>
+                <div class="timeline-card">
+                  <img src="public/assets/images/ws-painting.jpg" alt="Tô màu và trang trí" class="timeline-img" loading="lazy">
+                  <div class="timeline-content">
+                    <h4>Tô màu &amp; trang trí</h4>
+                    <p>Vẽ màu gốm, khắc tên kỷ niệm hoặc tạo hoa văn nổi mang dấu ấn riêng.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-node">04</div>
+                <div class="timeline-card">
+                  <img src="public/assets/images/ws-kiln.jpg" alt="Phơi, tráng men và nung hoàn thiện" class="timeline-img" loading="lazy">
+                  <div class="timeline-content">
+                    <h4>Phơi, tráng men &amp; nung hoàn thiện</h4>
+                    <p>Sản phẩm được phơi khô, tráng men và nung lò nhiệt độ cao để sử dụng bền lâu.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Interactive Booking Form -->
+    <section id="booking-form" class="section workshop-booking-section">
+      <div class="container">
+        <div class="booking-layout">
+          <div class="booking-info reveal">
+            <span class="section-eyebrow">Đặt lịch trực tuyến</span>
+            <h2 class="section-title">Giữ Chỗ Workshop Của Bạn</h2>
+            <p class="booking-desc">Điền thông tin bên cạnh để đặt lịch trải nghiệm. Xưởng sẽ liên hệ xác nhận khung giờ và chuẩn bị sẵn bàn xoay cho bạn.</p>
+
+            <div class="booking-summary-box">
+              <div class="booking-summary-row">
+                <span>Chi phí dự kiến</span>
+                <strong id="booking-total" class="booking-total-price">700.000₫</strong>
+              </div>
+              <p class="booking-summary-note" id="booking-summary-note">Tạm tính cho 2 khách · Trải Nghiệm Cơ Bản</p>
+            </div>
+
+            <div class="booking-contact-mini">
+              <p><strong>Địa điểm xưởng:</strong> Thôn Song An, xã Nguyễn Văn Linh, tỉnh Hưng Yên</p>
+              <p><strong>Hỗ trợ nhanh:</strong> <a href="tel:0978911843">0978 911 843</a> (8:30 – 20:30)</p>
+            </div>
+          </div>
+          <form id="workshop-booking-form" class="booking-form-card reveal" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="booking-package" class="form-label">Chọn gói workshop</label>
+                <select id="booking-package" name="package" class="form-control" required>
+                  <optgroup label="1. Workshop Vẽ">
+                    <option value="ve-voi" data-price="159000">Vẽ vời (159.000đ/khách)</option>
+                  </optgroup>
+                  <optgroup label="2. Workshop Nặn (Nặn nặn)">
+                    <option value="xiu-xiu" data-price="149000">Nặn nặn - Xíu xiu (149.000đ/khách)</option>
+                    <option value="vua-van" data-price="199000">Nặn nặn - Vừa vặn (199.000đ/khách)</option>
+                    <option value="bu-bam" data-price="269000">Nặn nặn - Bụ bẫm (269.000đ/khách)</option>
+                  </optgroup>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="booking-guests" class="form-label">Số lượng khách</label>
+                <div class="guest-stepper">
+                  <button type="button" class="stepper-btn js-guest-minus" aria-label="Giảm số khách">−</button>
+                  <input type="number" id="booking-guests" name="guests" class="form-control" min="1" max="30" value="2" required>
+                  <button type="button" class="stepper-btn js-guest-plus" aria-label="Tăng số khách">+</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="booking-date" class="form-label">Ngày tham gia</label>
+                <input type="date" id="booking-date" name="date" class="form-control" required>
+              </div>
+              <div class="form-group">
+                <label for="booking-slot" class="form-label">Khung giờ</label>
+                <div class="slot-pills" role="group" aria-label="Chọn khung giờ">
+                  <button type="button" class="slot-pill is-active" data-slot="09:00 - 11:30">09:00 – 11:30</button>
+                  <button type="button" class="slot-pill" data-slot="14:00 - 16:30">14:00 – 16:30</button>
+                  <button type="button" class="slot-pill" data-slot="18:30 - 21:00">18:30 – 21:00</button>
+                </div>
+                <select id="booking-slot" name="slot" class="form-control sr-only" required>
+                  <option value="09:00 - 11:30">09:00 – 11:30 (Buổi sáng)</option>
+                  <option value="14:00 - 16:30">14:00 – 16:30 (Buổi chiều)</option>
+                  <option value="18:30 - 21:00">18:30 – 21:00 (Buổi tối · T6–CN)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="booking-name" class="form-label">Họ và tên</label>
+                <input type="text" id="booking-name" name="name" class="form-control" placeholder="Nguyễn Minh Anh" required>
+              </div>
+              <div class="form-group">
+                <label for="booking-phone" class="form-label">Số điện thoại</label>
+                <input type="tel" id="booking-phone" name="phone" class="form-control" placeholder="0978 911 843" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="booking-notes" class="form-label">Ghi chú thêm (tùy chọn)</label>
+              <textarea id="booking-notes" name="notes" class="form-control" rows="3" placeholder="Ví dụ: Chọn cơ sở Hà Nội hoặc TP.HCM, có trẻ em đi cùng, yêu cầu đặc biệt..."></textarea>
+            </div>
+
+            <div id="booking-feedback" class="booking-feedback" role="status" aria-live="polite"></div>
+
+            <button type="submit" class="btn btn-primary btn-lg btn-block">Xác nhận đặt lịch</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Placeholder Policies & FAQ Accordion -->
+    <section id="faq" class="section workshop-faq-section">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow">Thông tin cần biết</span>
+          <h2 class="section-title">Chính Sách &amp; Câu Hỏi Thường Gặp (Dự Kiến)</h2>
+          <p class="section-subtitle">Lưu ý: Các chính sách dưới đây là thông tin mẫu/dự kiến và có thể được điều chỉnh linh hoạt khi xưởng xác nhận lịch hẹn.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item reveal" open>
+            <summary class="faq-question">Chính sách đổi lịch &amp; hủy hẹn (Dự kiến)</summary>
+            <div class="faq-answer">
+              <p>Bạn có thể đổi lịch miễn phí trước giờ hẹn ít nhất 24 giờ qua hotline hoặc tin nhắn. Nếu có việc đột xuất sát giờ, xưởng sẽ hỗ trợ dời sang khung giờ còn trống gần nhất trong tuần.</p>
+            </div>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary class="faq-question">Thời gian nhận gốm sau khi nung (Dự kiến)</summary>
+            <div class="faq-answer">
+              <p>Sau buổi workshop, sản phẩm cần 7–10 ngày để phơi khô tự nhiên, nung sơ, tráng men và nung hoàn thiện ở 1.250°C. Xưởng sẽ nhắn tin thông báo ngay khi gốm ra lò để bạn ghé nhận hoặc đặt giao tận nơi.</p>
+            </div>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary class="faq-question">Chi phí gói đã bao gồm nguyên liệu chưa? (Dự kiến)</summary>
+            <div class="faq-answer">
+              <p>Có. Mức giá dự kiến đã bao gồm toàn bộ đất sét, tạp dề, dụng cụ chuốt bàn xoay, màu men vẽ cơ bản, chi phí nung lò 2 lần và đóng gói chống vỡ khi bàn giao thành phẩm.</p>
+            </div>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary class="faq-question">Chưa từng làm gốm bao giờ có tham gia được không?</summary>
+            <div class="faq-answer">
+              <p>Hoàn toàn được! Hơn 85% khách tham gia tại Gốm Ơi là người mới bắt đầu. Nghệ nhân sẽ hướng dẫn từng bước từ cách nhào đất, giữ thăng bằng trên bàn xoay đến trang trí hoàn thiện.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="src/data/media.js?v=11"></script>
+  <script src="src/data/products.js?v=11"></script>
+  <script src="src/scripts/store.js"></script>
+  <script src="src/scripts/layout.js?v=16"></script>
+  <script>
+    if (window.GomLayout && typeof window.GomLayout.init === 'function') {
+      window.GomLayout.init({ activePage: 'workshop' });
+    }
+  </script>
+  <script src="src/scripts/pages/workshop.js?v=3"></script>
+</body>
+</html>

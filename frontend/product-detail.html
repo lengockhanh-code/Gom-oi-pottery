@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chi tiết sản phẩm — Gốm Ơi</title>
+  <meta name="description" content="Chi tiết tác phẩm gốm thủ công Gốm Ơi: thông số kỹ thuật, màu men, kích thước, đánh giá khách hàng và đặt mua trực tuyến.">
+  <link rel="icon" type="image/png" href="public/assets/logo-gom-oi-brush-transparent-v6.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/styles/tokens.css">
+  <link rel="stylesheet" href="src/styles/base.css?v=3">
+  <link rel="stylesheet" href="src/styles/components.css?v=13">
+  <link rel="stylesheet" href="src/styles/product-detail.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main id="main-content" class="pdp-page">
+    <!-- Breadcrumb -->
+    <div class="pdp-breadcrumb-wrap">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Đường dẫn">
+          <ol id="pdp-breadcrumb" class="breadcrumb-list">
+            <li class="breadcrumb-item"><a href="index.html">Trang chủ</a></li>
+            <li class="breadcrumb-sep" aria-hidden="true">/</li>
+            <li class="breadcrumb-item"><a href="products.html">Sản phẩm</a></li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+
+    <!-- Main Product Showcase -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="pdp-grid">
+          <!-- Left: Interactive Image Gallery -->
+          <div class="pdp-gallery">
+            <div class="pdp-main-img-wrap">
+              <div id="pdp-badges" class="pdp-img-badges"></div>
+              <img id="pdp-main-img" src="" alt="Hình ảnh sản phẩm gốm thủ công">
+            </div>
+            <div id="pdp-thumbs" class="pdp-thumbs" role="group" aria-label="Ảnh thu nhỏ sản phẩm"></div>
+          </div>
+
+          <!-- Right: Product Info & Purchase Controls -->
+          <div class="pdp-info">
+            <div class="pdp-meta-top">
+              <a id="pdp-category-link" href="products.html" class="pdp-category-pill"></a>
+              <span id="pdp-stock-pill" class="badge badge-accent">Còn hàng</span>
+            </div>
+
+            <h1 id="pdp-title" class="pdp-title"></h1>
+
+            <div class="pdp-rating-row">
+              <div id="pdp-rating-stars" class="star-rating"></div>
+              <span class="pdp-rating-sep" aria-hidden="true">·</span>
+              <a href="#pdp-tabs-section" id="pdp-reviews-jump" class="pdp-reviews-jump"></a>
+            </div>
+
+            <div class="pdp-price-box">
+              <span id="pdp-price-current" class="pdp-price-current"></span>
+              <span id="pdp-price-original" class="pdp-price-original" hidden></span>
+              <span id="pdp-discount-badge" class="badge badge-discount" hidden></span>
+            </div>
+
+            <p id="pdp-short-desc" class="pdp-short-desc"></p>
+
+            <!-- Glaze Variants -->
+            <div id="pdp-variants-block" class="pdp-variants-block">
+              <div class="pdp-option-header">
+                <span class="pdp-option-label">Dòng men / Phiên bản:</span>
+                <strong id="pdp-selected-variant-name" class="pdp-selected-variant"></strong>
+              </div>
+              <div id="pdp-variant-swatches" class="pdp-variant-swatches" role="radiogroup" aria-label="Chọn màu men"></div>
+            </div>
+
+            <!-- Quantity & Actions -->
+            <div class="pdp-purchase-row">
+              <div class="pdp-qty-wrap">
+                <span class="pdp-qty-label">Số lượng</span>
+                <div class="qty-stepper pdp-qty-stepper">
+                  <button type="button" id="pdp-qty-dec" class="qty-btn" aria-label="Giảm số lượng">&minus;</button>
+                  <span id="pdp-qty-value" class="qty-value" aria-live="polite">1</span>
+                  <button type="button" id="pdp-qty-inc" class="qty-btn" aria-label="Tăng số lượng">+</button>
+                </div>
+              </div>
+
+              <button type="button" id="pdp-wishlist-btn" class="btn btn-outline pdp-wishlist-btn" data-wishlist-id="" aria-pressed="false">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+                <span id="pdp-wishlist-label">Yêu thích</span>
+              </button>
+            </div>
+
+            <div class="pdp-cta-stack">
+              <button type="button" id="pdp-add-to-cart" class="btn btn-primary btn-lg pdp-cta-btn">Thêm vào giỏ hàng</button>
+              <button type="button" id="pdp-buy-now" class="btn btn-secondary btn-lg pdp-cta-btn">Mua ngay</button>
+            </div>
+
+            <!-- Shipping & Warranty Highlights -->
+            <div class="pdp-highlights">
+              <div class="pdp-highlight-item">
+                <span class="pdp-highlight-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>
+                </span>
+                <div>
+                  <strong>Đóng gói 3 lớp chống vỡ</strong>
+                  <span>Kiểm tra hàng trước khi thanh toán</span>
+                </div>
+              </div>
+              <div class="pdp-highlight-item">
+                <span class="pdp-highlight-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 18H3c-.6 0-1-.4-1-1V7c0-.6.4-1 1-1h10c.6 0 1 .4 1 1v11"/><path d="M14 9h4l4 4v4c0 .6-.4 1-1 1h-2"/><circle cx="7" cy="18" r="2"/><path d="M15 18H9"/><circle cx="17" cy="18" r="2"/></svg>
+                </span>
+                <div>
+                  <strong>Miễn phí vận chuyển</strong>
+                  <span>Áp dụng toàn quốc cho đơn từ 1.000.000₫</span>
+                </div>
+              </div>
+              <div class="pdp-highlight-item">
+                <span class="pdp-highlight-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                </span>
+                <div>
+                  <strong>Đổi mới trong 7 ngày</strong>
+                  <span>Bảo hành men không chì, nung 1.250°C</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Details / Specs / Reviews Tabs -->
+    <section id="pdp-tabs-section" class="section-sm section-surface">
+      <div class="container">
+        <div class="pdp-tabs-card">
+          <div class="tabs">
+            <div class="tab-list" role="tablist" aria-label="Thông tin chi tiết sản phẩm">
+              <button type="button" class="tab-btn active" role="tab" id="tab-btn-desc" aria-selected="true" aria-controls="tab-panel-desc" data-tab="desc">Mô tả chi tiết</button>
+              <button type="button" class="tab-btn" role="tab" id="tab-btn-specs" aria-selected="false" aria-controls="tab-panel-specs" data-tab="specs">Thông số kỹ thuật</button>
+              <button type="button" class="tab-btn" role="tab" id="tab-btn-reviews" aria-selected="false" aria-controls="tab-panel-reviews" data-tab="reviews">Đánh giá khách hàng</button>
+            </div>
+
+            <div class="tab-panel" id="tab-panel-desc" role="tabpanel" aria-labelledby="tab-btn-desc">
+              <div id="pdp-desc-content" class="pdp-desc-content"></div>
+            </div>
+
+            <div class="tab-panel" id="tab-panel-specs" role="tabpanel" aria-labelledby="tab-btn-specs" hidden>
+              <div class="pdp-specs-wrap">
+                <table class="pdp-specs-table">
+                  <tbody id="pdp-specs-body"></tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="tab-panel" id="tab-panel-reviews" role="tabpanel" aria-labelledby="tab-btn-reviews" hidden>
+              <div id="pdp-reviews-content" class="pdp-reviews-content"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Related Products -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-eyebrow">Gợi ý kết hợp</span>
+            <h2 class="section-title">Tác Phẩm Tương Tự</h2>
+          </div>
+          <a id="pdp-related-all-link" href="products.html" class="btn btn-outline btn-sm">Xem thêm sản phẩm &rarr;</a>
+        </div>
+        <div id="pdp-related-grid" class="grid-4"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="src/data/media.js?v=11"></script>
+  <script src="src/data/products.js?v=11"></script>
+  <script src="src/scripts/store.js"></script>
+  <script src="src/scripts/layout.js?v=16"></script>
+  <script src="src/scripts/pages/product-detail.js"></script>
+</body>
+</html>

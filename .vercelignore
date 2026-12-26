@@ -1,0 +1,4 @@
+assets/images/originals/
+assets/images/*.md
+tmp/
+.env*

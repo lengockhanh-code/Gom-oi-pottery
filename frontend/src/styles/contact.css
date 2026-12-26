@@ -1,0 +1,340 @@
+.contact-page {
+  padding: 28px 0 72px;
+}
+
+.contact-page-header {
+  max-width: 740px;
+  padding-bottom: 24px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid var(--border-color, #E6DCD0);
+}
+
+.contact-eyebrow {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-primary, #8C4A27);
+  margin-bottom: 6px;
+}
+
+.contact-page-title {
+  font-family: var(--font-heading, 'Playfair Display', Georgia, serif);
+  font-size: clamp(1.75rem, 3.2vw, 2.4rem);
+  font-weight: 600;
+  color: var(--color-text, #241E1A);
+  margin: 0 0 10px;
+  line-height: 1.2;
+}
+
+.contact-page-lead {
+  margin: 0;
+  color: var(--color-muted, #6E6259);
+  line-height: 1.6;
+}
+
+/* Showrooms */
+.showrooms-section {
+  margin-bottom: 40px;
+}
+
+.showrooms-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.showroom-card {
+  background: var(--color-surface, #FFFFFF);
+  border: 1px solid var(--border-color, #E6DCD0);
+  border-radius: 18px;
+  padding: 26px 28px;
+}
+
+.showroom-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: #FBF4EE;
+  color: var(--color-primary, #8C4A27);
+  font-size: 0.78rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.showroom-badge.is-celadon {
+  background: #EFF4EF;
+  color: #38523A;
+}
+
+.showroom-card h2 {
+  font-family: var(--font-heading, 'Playfair Display', Georgia, serif);
+  font-size: 1.38rem;
+  margin: 0 0 16px;
+  color: var(--color-text, #241E1A);
+}
+
+.showroom-meta {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 0.94rem;
+}
+
+.showroom-meta li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  line-height: 1.5;
+  color: var(--color-muted, #6E6259);
+}
+
+.showroom-meta li strong {
+  color: var(--color-text, #241E1A);
+}
+
+.showroom-meta a {
+  color: var(--color-primary, #8C4A27);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.showroom-meta a:hover {
+  text-decoration: underline;
+}
+
+/* Main Grid: Form + FAQ */
+.contact-main-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.95fr);
+  gap: 28px;
+  align-items: start;
+}
+
+.contact-form-card,
+.faq-card {
+  background: var(--color-surface, #FFFFFF);
+  border: 1px solid var(--border-color, #E6DCD0);
+  border-radius: 18px;
+  padding: 28px;
+}
+
+.contact-section-title {
+  font-family: var(--font-heading, 'Playfair Display', Georgia, serif);
+  font-size: 1.45rem;
+  margin: 0 0 8px;
+  color: var(--color-text, #241E1A);
+}
+
+.contact-section-desc {
+  margin: 0 0 22px;
+  font-size: 0.92rem;
+  color: var(--color-muted, #6E6259);
+  line-height: 1.55;
+}
+
+.contact-form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.contact-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.contact-field label {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--color-text, #241E1A);
+}
+
+.req {
+  color: #B43C25;
+}
+
+.contact-field input,
+.contact-field select,
+.contact-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 14px;
+  border: 1px solid var(--border-color, #E6DCD0);
+  border-radius: 10px;
+  background: var(--color-bg, #FAF6F0);
+  color: var(--color-text, #241E1A);
+  font-family: inherit;
+  font-size: 0.93rem;
+}
+
+.contact-field input:focus,
+.contact-field select:focus,
+.contact-field textarea:focus {
+  outline: none;
+  border-color: var(--color-primary, #8C4A27);
+  background: #FFFFFF;
+}
+
+.contact-field.has-error input,
+.contact-field.has-error textarea {
+  border-color: #B43C25;
+  background: #FFF9F8;
+}
+
+.contact-err {
+  font-size: 0.8rem;
+  color: #B43C25;
+  min-height: 1em;
+}
+
+.contact-submit-btn {
+  width: 100%;
+  padding: 13px 20px;
+  font-size: 0.98rem;
+  justify-content: center;
+}
+
+.contact-success-banner {
+  margin-top: 14px;
+  padding: 14px 16px;
+  border-radius: 10px;
+  background: #EFF4EF;
+  border: 1px solid #C7D7C8;
+  color: #2E4B31;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+/* FAQ Accordion */
+.faq-list {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.faq-item {
+  border: 1px solid var(--border-color, #E6DCD0);
+  border-radius: 12px;
+  background: var(--color-bg, #FAF6F0);
+  overflow: hidden;
+}
+
+.faq-item.is-open {
+  background: #FFFFFF;
+  border-color: var(--color-primary, #8C4A27);
+}
+
+.faq-trigger {
+  width: 100%;
+  padding: 15px 16px;
+  border: none;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  text-align: left;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--color-text, #241E1A);
+  cursor: pointer;
+}
+
+.faq-trigger:hover {
+  color: var(--color-primary, #8C4A27);
+}
+
+.faq-icon {
+  position: relative;
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+
+.faq-icon::before,
+.faq-icon::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 14px;
+  height: 2px;
+  background: currentColor;
+  transform: translateY(-50%);
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.faq-icon::after {
+  transform: translateY(-50%) rotate(90deg);
+}
+
+.faq-trigger[aria-expanded="true"] .faq-icon::after {
+  transform: translateY(-50%) rotate(0deg);
+  opacity: 0;
+}
+
+.faq-panel {
+  padding: 0 16px 16px;
+}
+
+.faq-panel[hidden] {
+  display: none;
+}
+
+.faq-panel p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--color-muted, #6E6259);
+  line-height: 1.65;
+}
+
+@media (max-width: 960px) {
+  .contact-main-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .showrooms-grid,
+  .contact-form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .showroom-card,
+  .contact-form-card,
+  .faq-card {
+    padding: 20px 18px;
+  }
+}
+
+.showrooms-grid { grid-template-columns:minmax(300px, .85fr) minmax(0,2fr); align-items:stretch; gap:28px; min-height:580px; }
+.showrooms-grid .showroom-card { padding:32px 28px; }
+.showrooms-grid .showroom-meta { gap:24px; margin-top:28px; }
+.showrooms-grid .showroom-meta li { display:block; }
+.showrooms-grid .showroom-meta strong { display:block; margin-bottom:6px; }
+.showroom-map-card { border:1px solid var(--border-color,#E6DCD0); border-radius:18px; overflow:hidden; display:flex; flex-direction:column; background:#fff; min-width:0; }
+.showroom-map-card iframe { width:100%; min-height:520px; flex:1; border:0; display:block; }
+.showroom-directions { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:16px 24px; color:var(--color-primary); font-weight:600; }
+.showroom-directions:hover { background:#FBF4EE; }
+.showroom-meta a { overflow-wrap:anywhere; }
+.contact-faq-section { margin-top:56px; }
+.contact-faq-section .faq-card { width:100%; }
+@media(max-width:960px) {
+  .showrooms-grid { grid-template-columns:minmax(260px,1fr) minmax(0,1.5fr); gap:20px; }
+}
+@media(max-width:720px) {
+  .showrooms-grid { grid-template-columns:1fr; min-height:0; }
+  .showrooms-grid .showroom-card { padding:26px 22px; }
+  .showrooms-grid .showroom-meta { gap:18px; margin-top:22px; }
+  .showroom-map-card iframe { min-height:400px; }
+  .contact-faq-section { margin-top:36px; }
+}

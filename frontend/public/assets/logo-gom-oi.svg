@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Gốm Ơi Logo">
+  <defs>
+    <linearGradient id="terracottaBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9C4D2B"/>
+      <stop offset="100%" stop-color="#7A3418"/>
+    </linearGradient>
+  </defs>
+  <!-- Rich terracotta badge -->
+  <circle cx="32" cy="32" r="30" fill="url(#terracottaBg)"/>
+  <circle cx="32" cy="32" r="27" fill="none" stroke="#FAF7F2" stroke-width="1.2" stroke-opacity="0.35"/>
+
+  <!-- Handcrafted ceramic vase -->
+  <path d="M26 15h12" stroke="#FAF7F2" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M27.5 15v4.2c0 1.8-1.4 3.2-2.8 4.6-2.5 2.4-4.2 5.7-4.2 9.4 0 5.6 3.5 10.6 11.5 11.3 8-.7 11.5-5.7 11.5-11.3 0-3.7-1.7-7-4.2-9.4-1.4-1.4-2.8-2.8-2.8-4.6V15"
+        fill="none" stroke="#FAF7F2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Decorative glaze band on vase -->
+  <path d="M22.2 31.5c3.2 1.6 6.4 1.6 9.8 0 3.4 1.6 6.6 1.6 9.8 0"
+        fill="none" stroke="#FAF7F2" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.85"/>
+
+  <!-- Pottery wheel base -->
+  <path d="M16 48.5h32" stroke="#FAF7F2" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M22 52.5h20" stroke="#FAF7F2" stroke-width="2" stroke-linecap="round" stroke-opacity="0.75"/>
+</svg>
